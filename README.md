@@ -109,6 +109,8 @@
 | `Fall` | <img height="150" src="https://github.com/jbuncopylocked/Jailbreak-Graphics/blob/main/2026/icons/Fall.png?raw=true" /> <img height="150" src="https://github.com/jbuncopylocked/Jailbreak-Graphics/blob/main/2026/thumbnails/Fall.png?raw=true" /> |
 |||
 | `The Takeback` | <img height="150" src="https://github.com/jbuncopylocked/Jailbreak-Graphics/blob/main/2026/icons/The Takeback.png?raw=true" /> <img height="150" src="https://github.com/jbuncopylocked/Jailbreak-Graphics/blob/main/2026/thumbnails/The Takeback.png?raw=true" /> |
+|||
+| `Winter` | <img height="150" src="https://github.com/jbuncopylocked/Jailbreak-Graphics/blob/main/2026/icons/Winter_1.png?raw=true" /> <img height="150" src="https://github.com/jbuncopylocked/Jailbreak-Graphics/blob/main/2026/thumbnails/Winter_1.png?raw=true" /> <br> <img height="150" src="https://github.com/jbuncopylocked/Jailbreak-Graphics/blob/main/2026/icons/Winter_2.png?raw=true" /> <img height="150" src="https://github.com/jbuncopylocked/Jailbreak-Graphics/blob/main/2026/thumbnails/Winter_2.png?raw=true" /> <br> <img height="150" src="https://github.com/jbuncopylocked/Jailbreak-Graphics/blob/main/2026/thumbnails/Winter_3.png?raw=true" /> |
 
 </details>
 
